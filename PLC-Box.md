@@ -1,0 +1,1 @@
+We are using a CompactLogix L24 PLC Processor(1769-L24ER-QBFC1B). We have one input for a field E-stop and a 5-channel output for a stack light cloning the operation FIRST stack light. All other IOs are remote. Unlike FIRST, the PLC is running as a Modbus TCP/IP slave, Cheesy Arena runs as a Modbus Master. 

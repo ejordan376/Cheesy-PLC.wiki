@@ -1,4 +1,5 @@
-The ACC has an armor block with 4 channels of 12v control. There is a Red and Blue version. We use one or both as needed.
+The ACC has an armor block with 4 channels of 12v output control, 0/1 & 2/3. Leaving the other 12 channels as 24v DIO.
+There is a Red and Blue version. We use one or both as needed.
 
 Major Components:
 

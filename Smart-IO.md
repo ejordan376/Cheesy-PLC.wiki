@@ -4,8 +4,6 @@ Major Components:
 
 ARMORBLOCK - 1732E-8IOLM12R
 
-Power filter - 4983-DC240-03
-
 POWER SUPPLY 24V - 1606-XL120D
 
 Stratix 2000 Switch - 1783-US5T

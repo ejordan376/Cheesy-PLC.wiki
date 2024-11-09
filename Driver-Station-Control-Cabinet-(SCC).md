@@ -1,4 +1,4 @@
-There are 2 SCCs with red and blue back plates to differentiate them. Inside there is a 10-port Stratix 8000 Layer 2 switch with an expansion module with 4 POE ports and 4 regular ports. We use one of the 2 GibEth for an uplink back to the main switch and have the 3 team VLAN ports, then 8 exposed (4POE) general-use VLAN100 ports. On top is an Armorblock (1732E-16CFGM12R) for io, the Estop and Astop connections are static but the other 5 ports change from year to year. The label is from the 2022 game.
+There are 2 SCCs with red and blue back plates to differentiate them. Inside is a 20-port Stratix 5400 Layer 2 switch with 8 POE ports. We use one port for an uplink back to the main switch and have the 3 team VLAN ports, then 8 exposed POE general-use VLAN100 ports. On top is an Armorblock (1732E-16CFGM12R) for io, the Estop and Astop connections are static but the other 5 ports change from year to year. The label is from the 2022 game.
 
 Major Components:
 
